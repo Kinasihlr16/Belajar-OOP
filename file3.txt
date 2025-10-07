@@ -1,3 +1,0 @@
-ini adalah isi file3.txt
-ini aku coba edit di file3.txt
-coba aku tambahkan sesuatu disini lagi

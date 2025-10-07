@@ -1,1 +1,2 @@
 file1.txt
+ini aku coba tambahkan di file 1

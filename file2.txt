@@ -1,1 +1,2 @@
 ini adalah file2.txt
+ini aku coba tambahkan sesuatu di file 2
